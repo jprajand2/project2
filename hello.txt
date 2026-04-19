@@ -1,3 +1,4 @@
 this is first line
 this is second line
 This is the last line
+[A[A[B[B[Bthis is the line added in branch2
